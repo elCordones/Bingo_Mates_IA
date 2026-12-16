@@ -1076,7 +1076,7 @@ ${detailsText}
                 <div className="font-bold text-sm mb-1">© 2025 David Cordones</div>
                 <div className="flex flex-col sm:flex-row justify-center items-center gap-2 sm:gap-4">
                     <span>
-                        Licencia del código: <a href="./LICENSE.txt" target="_blank" className="text-secondary hover:underline">AGPL v3</a>
+                        Licencia del código: <a href="./LICENSE" target="_blank" className="text-secondary hover:underline">AGPL v3</a>
                     </span>
                     <span className="hidden sm:inline text-gray-300 dark:text-gray-600">|</span>
                     <span className="flex items-center gap-1">
